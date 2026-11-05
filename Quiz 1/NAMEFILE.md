@@ -6,7 +6,7 @@ Bradly Alicea
 Hannah Li  
 Elizabeth Abraham   
 Morgan Cahill       
-Susanna Piquer Barrachina    
+Susanna Piquer Barrachina            
 Alexander Zhao    
 Madelyn McNamara   
 Livia Lin        
@@ -23,7 +23,7 @@ Kenneth Shelton
 Anna Slowinski     
 Emma Wolf    
 Helsing He   
-<br>Ibrahim Kamran   
+Ibrahim Kamran   
 Ananya Kavatekar    
 Chiara Krishna-Reddy      
 Jessica Zheng     
